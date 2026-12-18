@@ -1,0 +1,6 @@
+fastapi[standard]>=0.168
+anthropic>=2.21
+# Vector DB for the /rag/vector example. Needs Python <= 3.13 on Windows for now (onnxruntime has no 3.15 wheel).
+chromadb>=1.0; python_version < "3.14"
+# tokenizers 1.0 removed a method that Chroma's default embedding model still uses.
+tokenizers<1.0; python_version < "3.14"
